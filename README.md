@@ -107,7 +107,7 @@ Actualmente estoy profundizando en **Cybersecurity** y **DevOps**, incorporando 
 
 <a href="mailto:lenithblock@gmail.com"><img src="https://img.shields.io/badge/LENITHBLOCK%40GMAIL.COM-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000" height="36" alt="Email" /></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/lenith-block-52256a3a1"><img src="./assets/linkedin.png" height="36" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/lenith-block-52256a3a1"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMyAwaDE4YTMgMyAwIDAgMSAzIDN2MThhMyAzIDAgMCAxLTMgM0gzYTMgMyAwIDAgMS0zLTNWM2EzIDMgMCAwIDEgMy0zek01IDMuMWEyIDIgMCAxIDAgMCA0IDIgMiAwIDAgMCAwLTR6TTMuMyA5aDMuNHYxMS43SDMuM3pNOS40IDloMy4ydjEuNmMuNS0xIDEuOC0xLjkgMy41LTEuOSAzLjUgMCA0LjMgMi4zIDQuMyA1LjN2Ni43aC0zLjR2LTZjMC0xLjQgMC0zLTEuOS0zcy0yLjEgMS41LTIuMSAyLjl2Ni4xSDkuNHoiLz48L3N2Zz4%3D" height="36" alt="LinkedIn" /></a>
 
 
 `AUTOMATION` · `FULL STACK` · `CYBERSECURITY` · `DEVOPS`
