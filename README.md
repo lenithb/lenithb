@@ -105,11 +105,14 @@ Actualmente estoy profundizando en **Cybersecurity** y **DevOps**, incorporando 
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/LENITHBLOCK%40GMAIL.COM-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:lenithblock@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lenithb)
+Disponible para proyectos y oportunidades como **Backend Developer Jr.**  
+Español · English B1 · Argentina (UTC-3)
 
+<br>
 
-`AUTOMATION` · `FULL STACK` · `CYBERSECURITY` · `DEVOPS`
+<a href="mailto:lenithblock@gmail.com"><img src="https://img.shields.io/badge/LENITHBLOCK%40GMAIL.COM-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000" height="36" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/lenith-block-52256a3a1"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" height="36" /></a>
 
 <img src="./assets/waves.webp" width="100%" alt="" />
 
