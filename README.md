@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="88%" alt="Lenith Block" />
+<img src="./assets/header.webp" width="88%" alt="Lenith Block" />
 
 </div>
 
@@ -33,7 +33,7 @@ Actualmente estoy profundizando en **Cybersecurity** y **DevOps**, incorporando 
 
 <div align="center">
 
-<img src="./assets/waves.svg" width="100%" alt="" />
+<img src="./assets/waves.webp" width="100%" alt="" />
 
 </div>
 
@@ -82,7 +82,7 @@ Actualmente estoy profundizando en **Cybersecurity** y **DevOps**, incorporando 
 
 <div align="center">
 
-<img src="./assets/certifications.gif" width="100%" alt="Certifications gallery" />
+<img src="./assets/certifications_v2.webp" width="100%" alt="Certifications gallery" />
 
 </div>
 <div align="center">
@@ -95,7 +95,7 @@ Actualmente estoy profundizando en **Cybersecurity** y **DevOps**, incorporando 
 
 <div align="center">
 
-<img src="./assets/waves.svg" width="100%" alt="" />
+<img src="./assets/waves.webp" width="100%" alt="" />
 
 </div>
 
@@ -111,6 +111,6 @@ Actualmente estoy profundizando en **Cybersecurity** y **DevOps**, incorporando 
 
 `AUTOMATION` · `FULL STACK` · `CYBERSECURITY` · `DEVOPS`
 
-<img src="./assets/waves.svg" width="100%" alt="" />
+<img src="./assets/waves.webp" width="100%" alt="" />
 
 </div>
