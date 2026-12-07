@@ -82,7 +82,7 @@ Actualmente estoy profundizando en **Cybersecurity** y **DevOps**, incorporando 
 
 <div align="center">
 
-<img src="./assets/certifications_v2.webp" width="100%" alt="Certifications gallery" />
+<img src="./assets/certifications.webp" width="100%" alt="Certifications gallery" />
 
 </div>
 <div align="center">
