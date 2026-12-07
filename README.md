@@ -87,6 +87,8 @@ Actualmente estoy profundizando en **Cybersecurity** y **DevOps**, incorporando 
 </div>
 <div align="center">
 
+<br><br>
+
 [![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-FFFFFF?style=for-the-badge&logo=freecodecamp&logoColor=000000)](https://freecodecamp.org/certification/lenithb/responsive-web-design)
 &nbsp;
 [![English B1](https://img.shields.io/badge/English%20B1-FFFFFF?style=for-the-badge&logo=freecodecamp&logoColor=000000)](https://freecodecamp.org/certification/lenithb/b1-english-for-developers)
